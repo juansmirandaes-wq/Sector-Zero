@@ -1,0 +1,10 @@
+MÚSICA (Pixabay, licencia de contenido de Pixabay: uso libre)
+  musica_menu.mp3    "Space" - Leberch                     (menú y saltos al hiperespacio)
+  musica_nivel1.mp3  "8-bit retro" - Monume                (Tierra)
+  musica_nivel2.mp3  "Retro arcade game music" - Mondamusic (Marte)
+  musica_nivel3.mp3  "Synthwave arcade retro nights" - Alex Morgan (Saturno)
+  musica_nivel4.mp3  "8-bit retro" - Mondamusic            (Sol)
+  musica_jefe.mp3    "Retro arcade game music" - MFCC      (jefes y Agujero negro)
+
+EFECTOS Y MELODÍAS CORTAS (Kenney.nl, licencia CC0 / dominio público)
+  Paquetes "Sci-fi Sounds" y "Music Jingles". Ver LICENCIA_kenney.txt
