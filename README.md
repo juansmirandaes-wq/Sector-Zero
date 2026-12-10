@@ -1,6 +1,6 @@
 # Sector-Zero
 Es un juego arcade de una nave espacial
-Ninguno seleccionado
+
 
 Ir al contenido
 Uso de Correo de Fundación Universitaria Internacional del Trópico Americano Unitrópico con lectores de pantalla
