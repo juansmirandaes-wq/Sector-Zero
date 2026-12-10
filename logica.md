@@ -1101,4 +1101,12 @@ class Juego:
         self.portales = [p for p in self.portales if p.activa]
         if self.hackeo_objetivo is not None and not self.hackeo_objetivo.activa:
             self.hackeo_objetivo, self.hackeo_progreso = None, 0.0
-            
+
+```mermaid
+classDiagram
+    class NombreDeTuClase {
+        +tipo atributo
+        +metodo() tipoRetorno
+    }
+```
+
